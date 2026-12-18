@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>歌词点读 · You're On Your Own, Kid - Taylor Swift</title>
+<style>
+*{box-sizing:border-box}
+html{background:#f7f4ee}
+body{margin:0;color:#26221d;-webkit-font-smoothing:antialiased;
+     font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:40px 18px 64px}
+header{margin-bottom:18px}
+h1{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:clamp(26px,5vw,38px);
+   margin:0 0 8px;line-height:1.15;letter-spacing:-.01em}
+.meta{font-size:11.5px;line-height:1.8;color:#b3a99a;margin:0}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+         margin:20px 0 10px;padding:10px 14px;background:#fffdf8;border:1px solid #ebe4d7;border-radius:11px}
+.tip{font-size:12.5px;color:#8a8072}
+.seg{display:inline-flex;background:#f2ece1;border-radius:9px;padding:3px}
+.seg button{appearance:none;border:0;background:transparent;font:inherit;font-size:12.5px;
+            color:#7a7165;padding:4px 12px;border-radius:7px;cursor:pointer;transition:all .18s}
+.seg button.on{background:#fffdf8;color:#26221d;box-shadow:0 1px 3px rgba(60,45,20,.14);font-weight:600}
+article{background:#fffdf8;border:1px solid #ebe4d7;border-radius:15px;padding:24px 26px 30px;
+        box-shadow:0 1px 2px rgba(60,45,20,.04),0 12px 32px -20px rgba(60,45,20,.3)}
+.verse{margin:0 0 24px}
+.verse:last-child{margin-bottom:0}
+.line{padding:2px 0}
+p{margin:0}
+p.en{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:17.5px;line-height:1.95;color:#1f1c18}
+p.zh{font-size:15.5px;line-height:1.7;margin:3px 0 0;color:#6b6459}
+p.note{font-size:12.5px;line-height:1.65;margin:5px 0 0;color:#a89e8f;text-align:right}
+.ipa{display:inline-block;white-space:nowrap;user-select:none;vertical-align:2px;
+     font-family:"Lucida Sans Unicode","Segoe UI","DejaVu Sans",sans-serif;
+     font-size:13px;line-height:1;color:#1f6f8b;background:#eef5f8;border:1px solid #d8e8ef;
+     border-radius:5px;padding:3px 5px 4px;margin:0 1px 0 2px;cursor:pointer;
+     transition:background .15s,transform .12s,color .15s}
+.ipa:hover{background:#ddeef5;border-color:#bfdde9}
+.ipa.playing{background:#ffe6b8;border-color:#f0cd7a;color:#8a5a00;transform:scale(1.08)}
+footer{margin-top:20px;font-size:11.5px;line-height:1.8;color:#b3a99a;text-align:center}
+@media(max-width:520px){.wrap{padding:24px 12px 48px}article{padding:16px 13px 22px}
+  p.en{font-size:16px}p.zh{font-size:14.5px}}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>You're On Your Own, Kid - Taylor Swift</h1>
+<p class="meta">Lyrics by：Jack Antonoff/Taylor Swift </p><p class="meta">Composed by：Jack Antonoff/Taylor Swift</p>
+<div class="toolbar"><span class="tip"></span><div class="seg"><button data-accent="1" class="on">英音</button><button data-accent="2">美音</button></div></div>
+</header>
+<article>
+<div class="player">
+
+<style>
+  .video{position:relative;width:100%;max-width:860px;margin:24px auto;aspect-ratio:16/9}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+</style>
+
+<div class="video">
+  <iframe src="https://player.bilibili.com/player.html?bvid=BV1op4y1w7uB&page=1&danmaku=0&autoplay=0&high_quality=1&as_wide=1"
+          allowfullscreen="true" scrolling="no" frameborder="0" ></iframe>
+</div>
+
+<div class="verse">
+</div>
+<div class="line">
+  <p class="en">Summer went away, still the yearning [ˈjɜː(r)nɪŋ] stays</p>
+  <p class="zh">夏已逝 思念依然叫嚣</p>
+  <p class="note">yearning n.渴望、向往；adj.思慕的、渴望的</p> <p class="note">year n渴望、渴求；想念、向往、怀念</p>
+</div>
+
+<div class="line">
+  <p class="en">I play it cool with the best of them</p>
+  <p class="zh">纵然蚀骨铭心 我也故作坦然</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I wait patiently, he's gonna notice me</p>
+  <p class="zh">我会耐心等待 或许他的目光会流连于我</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">It's okay, we're the best of friends</p>
+  <p class="zh">没关系 我们可是至交好友</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">Anyway</p>
+  <p class="zh">无论如何</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I hear it in your voice you're smokin' with your boys</p>
+  <p class="zh">听得出来 你正跟朋友们抽烟聊天</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I touch my phone as if it's your face</p>
+  <p class="zh">我靠近手机 就好像触摸到你的面庞</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I didn't choose this town, I dream of getting out</p>
+  <p class="zh">我选择背井离乡，去往更广阔的舞台 做梦都想逃离这座牢笼</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">There's just one who could make me stay</p>
+  <p class="zh">却只有一个你是我将会留下的理由</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">All my days</p>
+  <p class="zh">每个日日夜夜</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">From sprinkler [ˈsprɪŋklə(r)] splashes [ˈsplæʃɪz] to fireplace ashes[ˈæʃɪz]</p>
+  <p class="zh">每一天在等待中的欢欣雀跃到黯然神伤</p>
+  <p class="note">sprinkler 喷头；洒水器</p><p class="note">splash v. 泼溅、溅湿、戏水</p><p class="note">fireplace n.壁炉</p>
+</div>
+
+<div class="line">
+  <p class="en">I waited ages to see you there</p>
+  <p class="zh">对你的思念跨越无数个春夏秋冬/历尽千帆辗转只为在终点与你相遇</p>
+  <p class="note">age很长时间，很久（非正式）、年龄、时代</p>
+</div>
+
+<div class="line">
+  <p class="en">I search the party of better bodies</p>
+  <p class="zh">人群中幻影般浮现的脸，潮湿的黑色树枝上的花瓣</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">Just to learn that you never cared</p>
+  <p class="zh">终才醒悟 你对我真的毫不在意/</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You're on your own, kid</p>
+  <p class="zh">孩子 人生的路你独自前行</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You always have been</p>
+  <p class="zh">始终如此 不曾变更/其实历来如此</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I see the great escape, so long, Daisy May</p>
+  <p class="zh">我见证过脱身逃离 挥别曾经纯真/仿若看到逃生口的微光，黛西马埃的路途艰险</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I picked the petals ['pet(ə)l], he loves me not</p>
+  <p class="zh">扯下一片片花瓣，终预感到他不爱我</p>
+  <p class="note">pick 采、摘 </p> <p class="note">petal n.花瓣</p>
+</div>
+
+<div class="line">
+  <p class="en">Something different bloomed [bluːmd], writing in my room</p>
+  <p class="zh">才思却在不经意间，悄然绽放出幽香</p>
+  <p class="note">bloom v.盛开；开花；繁殖；繁盛</p>
+</div>
+
+<div class="line">
+  <p class="en">I play my songs in the parking lot</p>
+  <p class="zh">停车场里弹奏着我创作的歌谣/我信手写下，做成歌，就在那个停车场里</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I'll run away</p>
+  <p class="zh">我远远逃离/然后驾车飞驰，离去</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">From sprinkler [ˈsprɪŋklə(r)] splashes [ˈsplæʃɪz] to fireplace ashes[ˈæʃɪz]</p>
+  <p class="zh">从草坪洒水喷头漫出的水珠，到噼啪作响的壁炉里的灰烬</p>
+  <p class="note">sprinkler 喷头；洒水器</p><p class="note">splash v. 泼溅、溅湿、戏水</p><p class="note">fireplace n.壁炉</p>
+</div>
+
+<div class="line">
+  <p class="en">I called a taxi to take me there</p>
+  <p class="zh">驶向我命运真正的心之所向</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I search the party of better bodies</p>
+  <p class="zh">我搜索那些极具才华的创作人/我已不执着于在派对中寻觅你的身影</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">Just to learn that my dreams aren't rare</p>
+  <p class="zh">只想证明我的这场音乐幻梦并非罕见/以为寻觅到真正的归属，原来别无二致</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You're on your own, kid</p>
+  <p class="zh">孩子 人生的路你独自前行</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You always have been</p>
+  <p class="zh">始终如此 不曾变更/其实历来如此</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">From sprinkler [ˈsprɪŋklə(r)] splashes [ˈsplæʃɪz] to fireplace ashes[ˈæʃɪz]</p>
+  <p class="zh">从年少成名的意气风发，到凤凰涅槃的死灰复生</p>
+  <p class="note">sprinkler 喷头；洒水器</p><p class="note">splash v. 泼溅、溅湿、戏水</p><p class="note">fireplace n.壁炉</p>
+</div>
+
+<div class="line">
+  <p class="en">I gave my blood, sweat [swet], and tears for this</p>
+  <p class="zh">倾尽所有心血 流尽所有热泪/我为此已奉献出我的血液、汗水，甚至泪水</p>
+  <p class="note">汗</p>
+</div>
+
+<div class="line">
+  <p class="en">I hosted [ˈhoʊstɪd] parties and starved [stɑː(r)vd] my body</p>
+  <p class="zh">我办了许多场派对 我忍饥挨饿/留恋辗转于名利场中，做所有人的“完美小姐”</p>
+  <p class="note">host v.主办(宴会等)；款待；主持节目 n.主人；许多；无数；大量</p> 
+  <p class="note">starve v.饿死、挨饿</p>
+</div>
+
+<div class="line">
+  <p class="en">Like I'd be saved by a perfect kiss</p>
+  <p class="zh">一个缱绻的吻即刻就能将我拯救/好像童话里一个吻，就能解决所有问题</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">The jokes weren't funny, I took the money</p>
+  <p class="zh">并不好笑的无趣笑话 我仍照单全收/应和着，无生趣的笑话，我照单全收</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">My friends from home don't know what to say</p>
+  <p class="zh">故乡的朋友们 不知该怎么开口劝我/亲近人的眼里，我已面目全非，丢失自我</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">I looked around in a blood-soaked [soʊkt] gown</p>
+  <p class="zh">身着血迹斑斑的礼服 我四下环顾/我衣着血色浸染的长袍，环顾四周</p>
+  <p class="note">soak 浸透；湿透 </p>
+</div>
+
+<div class="line">
+  <p class="en">And I saw something they can't take away</p>
+  <p class="zh">我亲眼见证他们无法夺走的一切/我已有了任何人都无法从我身上夺去的东西</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">'Cause there were pages turned</p>
+  <p class="zh">因为过去的一切画上句点/故事已被改写，翻起新的篇章</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">With the bridges burned</p>
+  <p class="zh">你的人生将开启新的章节/前路已燃，后路已断</p>
+  <p class="note">桥梁 烧</p>
+</div>
+
+<div class="line">
+  <p class="en">Everything you lose is a step you take</p>
+  <p class="zh">失去铸就你前行的路/失去的一切都有它的意义/失去的一切铸造你前进的路</p>
+  <p class="note">步</p>
+</div>
+
+<div class="line">
+  <p class="en">So make the friendship bracelets [ˈbreɪsləts]</p>
+  <p class="zh">那就让我们随遇而安编织起象征友谊的珠链</p>
+  <p class="note">bracelet 手镯；手链；臂镯</p>
+</div>
+
+<div class="line">
+  <p class="en">Take the moment and taste it</p>
+  <p class="zh">好好珍惜 好好享受/花些时间 尽情品尝这一切吧</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You've got no reason to be afraid</p>
+  <p class="zh">你不必畏惧 也不必害怕</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You're on your own, kid</p>
+  <p class="zh">孩子 人生的路你独自前行/有些路啊，只能你一个人走</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">Yeah you can face this</p>
+  <p class="zh">是啊 你可以从容面对/你得直面现实</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You're on your own, kid</p>
+  <p class="zh">孩子 人生的路你独自前行</p>
+  <p class="note"></p>
+</div>
+
+<div class="line">
+  <p class="en">You always have been</p>
+  <p class="zh">其实历来如此</p>
+  <p class="note"></p>
+</div>
+</article>
+<footer>歌词与译文版权归原作者及权利人所有，此处仅作个人学习标注使用。</footer>
+</div>
+<script>
+(function () {
+  /* 一个单词后面可以跟多个音标，重复标记也各自成块 */
+  var RE = /([A-Za-z][A-Za-z’'\-]*)((?:\s*\[[^\[\]\n]{1,40}\])+)/g;
+  var accent = 1;                       /* 1 英音，2 美音 */
+  var audio = new Audio();
+
+  Array.prototype.forEach.call(document.querySelectorAll('.en'), function (p) {
+    var raw = p.textContent;
+    p.innerHTML = raw.replace(RE, function (m, word, group) {
+      var ipas = group.match(/\[[^\[\]\n]{1,40}\]/g) || [];
+      var out = '<span>' + word + '</span>';
+      for (var i = 0; i < ipas.length; i++) {
+        out += '<span class="ipa" role="button" tabindex="0" data-say="' + word + '">' + ipas[i] + '</span>';
+      }
+      return out;
+    });
+  });
+
+  var seg = document.querySelector('.seg');
+  if (seg) seg.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    accent = +b.dataset.accent;
+    Array.prototype.forEach.call(seg.querySelectorAll('button'), function (x) {
+      x.classList.toggle('on', x === b);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var el = t.closest ? t.closest('.ipa') : null;
+    if (el) {
+      el.classList.add('playing');
+      setTimeout(function () { el.classList.remove('playing'); }, 800);
+      audio.src = 'https://dict.youdao.com/dictvoice?audio=' +
+                  encodeURIComponent(el.dataset.say) + '&type=' + accent;
+      audio.play().catch(function () {          /* 接口失败时用浏览器语音兜底 */
+        if (!('speechSynthesis' in window)) return;
+        var u = new SpeechSynthesisUtterance(el.dataset.say);
+        u.lang = accent === 1 ? 'en-GB' : 'en-US';
+        window.speechSynthesis.speak(u);
+      });
+      return;
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var el = e.target.closest ? e.target.closest('.ipa') : null;
+    if (el) { e.preventDefault(); el.click(); }
+  });
+
+})();
+</script>
+</body>
+</html>
